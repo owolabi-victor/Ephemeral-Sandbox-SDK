@@ -1,0 +1,20 @@
+{
+  "name": "ephemeral-sandbox-monorepo",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+   "scripts": {
+    "build": "npm run build -w @ephemeral-sandbox/core",
+    "watch": "npm run watch -w @ephemeral-sandbox/core",
+    "test": "npm run test -w @ephemeral-sandbox/core",
+    "test:clean": "npm run test:clean -w @ephemeral-sandbox/core",
+    "cleanup": "npm run cleanup -w @ephemeral-sandbox/core",
+    "cli": "npm run cli -w @ephemeral-sandbox/core --"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.9.3"
+  }
+}

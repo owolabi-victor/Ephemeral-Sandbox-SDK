@@ -1,0 +1,1 @@
+export type RuntimeType = 'react' | 'node' | 'fullstack'| 'python';

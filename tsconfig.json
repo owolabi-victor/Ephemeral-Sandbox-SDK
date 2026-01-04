@@ -1,0 +1,18 @@
+{
+  // ====================================
+  // MONOREPO ROOT TSCONFIG
+  // This file DOES NOT compile code.
+  // It ONLY coordinates package builds.
+  // ====================================
+
+  "files": [],
+
+  "references": [
+    { "path": "packages/core" }
+  ],
+
+  "compilerOptions": {
+    // Shared safety options only
+    "skipLibCheck": true
+  }
+}
